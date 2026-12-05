@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  color: #f8fafc;
+  text-decoration: none;
+  padding: 16px;
+}
+
+h1 {
+  margin: 24px auto;
+}
+
+main p {
+  margin: 12px auto;
+}
+
+aside nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  padding: 16px 24px;
+  color: #38bdf8;
+}
+nav p {
+  padding: 8px;
+}
+
+.dashboard {
+  background-color: #075985;
+  border-radius: 12px;
+}
+.application-container {
+  display: flex;
+}
+
+aside {
+  width: 220px;
+  flex-shrink: 0;
+  background-color: #1e293b;
+  padding: 20px;
+}
+
+main {
+  padding: 24px;
+  flex-grow: 1;
+  min-width: 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 140px;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  margin: 0;
+  text-align: center;
+  background-color: #1e293b;
+}
+
+.first {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+footer {
+  color: #94a3b8;
+  text-align: center;
+  padding: 20px;
+}
+
+section h2 {
+  color: #38bdf8;
+}
+
+section p {
+  color: #94a3b8;
+}
+.new {
+  color: white;
+}
+
+.updates {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+.section2 {
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px auto;
+}
+
+.updates p {
+  margin: 0;
+}
+
+.updates p:first-child {
+  color: #f8fafc;
+}
+
+.section2 hr {
+  border: 0;
+  border-top: 1px solid #475569;
+}
+
+@media (max-width: 768px) {
+  .application-container {
+    flex-direction: column;
+  }
+
+  aside {
+    padding: 12px;
+    width: 100%;
+  }
+
+  aside nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  aside nav p {
+    width: 100%;
+  }
+
+  aside nav a {
+    padding: 10px 12px;
+  }
+  main {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin: 16px 0;
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+  .first {
+    grid-template-columns: 1fr;
+  }
+
+  .updates {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  header {
+    padding: 12px 16px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
